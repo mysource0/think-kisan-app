@@ -47,10 +47,11 @@ function Profile() {
           </FieldSet>
           <FieldSet label="Device Detials">
 
-            <Text></Text>
-            <Text></Text>
-            <Text></Text>
-            <Text></Text>
+            <Text style={{fontWeight:'500'}}>Name  : Device 1</Text>
+            <Text>Available Features : </Text>
+            <Text>                      Transmitter</Text>
+            <Text>                      Receiver</Text>
+            <Text>                      Relay</Text>
           </FieldSet>
           <FieldSet label="Field Detials">
             <Text></Text>

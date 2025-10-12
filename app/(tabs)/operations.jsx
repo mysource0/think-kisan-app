@@ -10,6 +10,7 @@ import IrrigationMode from '../../components/dashboard/irrigationMode';
 import Colors from '../../constants/Colors';
 import Customslider from '../../components/customslider';
 import WeatherCard from '../../components/weatherCard';
+import { WebView } from 'react-native-webview';
 
 function Operations() {
   const [moistureValue, setMoistureValue] = useState(0);        // Final value
@@ -76,11 +77,13 @@ function Operations() {
         </View>
         <View style={{
 
-            margin:15,
-            borderRadius:15,
+            margin:5,
+            marginTop:30,
+            borderRadius:10,
         }}>
             <WeatherCard/>
         </View>
+
       </ScrollView>
     </SafeAreaView>
   );

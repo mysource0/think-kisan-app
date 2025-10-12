@@ -14,10 +14,10 @@ function Weather() {
   const [iconUrl, setIconUrl] = useState(null);
 
   useEffect(() => {
-    const tempRef = ref(database, 'Device1/weatherdata/temperature');
-    const humRef = ref(database, 'Device1/weatherdata/humidity');
-    const windRef = ref(database, 'Device1/weatherdata/wind');
-    const iconRef = ref(database, 'Device1/weatherdata/icon');
+    const tempRef = ref(database, 'weatherApi/weatherdata/temperature');
+    const humRef = ref(database, 'weatherApi/weatherdata/humidity');
+    const windRef = ref(database, 'weatherApi/weatherdata/wind');
+    const iconRef = ref(database, 'weatherApi/weatherdata/icon');
 
     const unsub1 = onValue(tempRef, (snap) => setTemperature(snap.val()));
     const unsub2 = onValue(humRef, (snap) => setHumidity(snap.val()));

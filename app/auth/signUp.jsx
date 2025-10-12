@@ -81,7 +81,7 @@ function SignUp() {
   };
 
   return (
-    <SafeAreaView>
+    <SafeAreaView style={{backgroundColor:"lightgreen", height:'100%'}}>
       <ScrollView contentContainerStyle={styles.container}>
         <StatusBar backgroundColor={Colors.StatusBar} hidden={false} barStyle="light-content" />
         <View>

@@ -19,7 +19,7 @@ export default function IrrigationMode() {
 
   // Read initial values from Firebase on mount
   useEffect(() => {
-    const moistureRef = ref(database, 'Device1/Moisture/realtime/realtime');
+    const moistureRef = ref(database, 'Device1/moisture_realtime/moisture_realtime');
     const autoMoistureRef = ref(database, 'Device1/moisture_set_tobe');
     const relayStatusRef = ref(database, 'Device1/relay_status');
     const relayAutomaticRef = ref(database, 'Device1/relay_automatic');

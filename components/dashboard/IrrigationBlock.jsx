@@ -9,7 +9,7 @@ function IrrigationBlock(props) {
     const [autoMoisture, setAutoMoisture] = useState();
     const [relaystatus, setRelaystatus]   = useState();
     useEffect(()=>{
-        const useref = ref(database, 'Device1/Moisture/realtime/realtime');
+        const useref = ref(database, 'Device1/moisture_realtime/moisture_realtime');
         const liveMoisture = onValue(useref, (snapshot)=>{
             setMoisturelive(snapshot.val());
         })

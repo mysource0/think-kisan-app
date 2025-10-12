@@ -2,7 +2,7 @@ import React from 'react';
 
 import Ionicons from '@expo/vector-icons/Ionicons';
 import Octicons from '@expo/vector-icons/Octicons';
-import { Text, View, TouchableOpacity } from 'react-native';
+import { Text, View, TouchableOpacity, Alert } from 'react-native';
 import { StyleSheet } from 'react-native';
 import Colors from '../constants/Colors';
 import { StatusBar } from 'react-native';
@@ -17,13 +17,18 @@ function Header(props) {
                             hidden={false}
                         />
 
-                <TouchableOpacity style={[styles.menu_bar]}>
+                <TouchableOpacity style={[styles.menu_bar]}
+                   onPress={() => Alert.alert('Will Update Soon')}
+                >
                     <Ionicons name="menu" size={28} color="black" />
                 </TouchableOpacity>  
 
                 <Text style={[styles.header_font]}>{props.name}</Text> 
                 
-                <TouchableOpacity style={[styles.search_icon]}>
+                <TouchableOpacity style={[styles.search_icon]}
+                onPress={() => Alert.alert('Will Update Soon')}
+                >
+                    
                     <Octicons name="search" size={26} color="black" />
                 </TouchableOpacity>
             </View>

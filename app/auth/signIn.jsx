@@ -33,7 +33,6 @@ function SignIn() {
   const getUserDetails = async () => {
     const result = await getDoc(doc(db, 'users', email.toLowerCase()));
     if (result.exists()) {
-      console.log(result.data())
       setUserdetails(result.data());
     } else {
       throw new Error('User data not found');
@@ -69,7 +68,7 @@ function SignIn() {
   };
 
   return (
-    <SafeAreaView>
+    <SafeAreaView style={{backgroundColor: "lightgreen", height:'100%'}}>
       <ScrollView style={styles.container}>
         <StatusBar backgroundColor={Colors.StatusBar} barStyle="light-content" />
         <Pressable

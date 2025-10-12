@@ -377,9 +377,8 @@ const Download = () => {
   return (
     <SafeAreaView style={styles.container}>
       <ScrollView>
-        <Header name="Generate Report" style={{ marginTop: 10 }} />
-
-        <Text style={styles.section}>User Details</Text>
+        <Header name="Generate Report" style={{ marginTop: 10 }} />   
+             <Text style={styles.section}>User Details</Text>
         {[
           ['Name', name, setName],
           ['Location', location, setLocation],
@@ -538,9 +537,9 @@ const Download = () => {
 export default Download;
 
 const styles = StyleSheet.create({
-  container: { flex: 1, padding: 15, backgroundColor: '#fff' },
+  container: { flex: 1, padding: 15, backgroundColor: 'lightgreen' },
   section: { fontSize: 18, fontWeight: 'bold', marginTop: 20, marginBottom: 10 },
-  input: { height: 40, borderColor: '#888', borderWidth: 1, marginBottom: 10, paddingHorizontal: 8, borderRadius: 5 },
+  input: { height: 40, borderColor: '#888', borderWidth: 1, marginBottom: 10, paddingHorizontal: 8, borderRadius: 5, fontWeight:'bold' },
   dateContainer: { marginBottom: 10 },
   dateText: { height: 40, borderColor: '#888', borderWidth: 1, paddingHorizontal: 8, borderRadius: 5, textAlignVertical: 'center' },
   radio: { flexDirection: 'row', alignItems: 'center', marginBottom: 6 },
